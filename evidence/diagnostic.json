@@ -1,0 +1,2221 @@
+{
+  "patients": 360,
+  "views": 811,
+  "rows": [
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9581033564959023,
+      "p3_iou_after_filter": 0.9581033564959023
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9397512615879245,
+      "p3_iou_after_filter": 0.9397512615879245
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9304627285696078,
+      "p3_iou_after_filter": 0.9304627285696078
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8309976877587061,
+      "p3_iou_after_filter": 0.8309976877587061
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9045356192347558,
+      "p3_iou_after_filter": 0.9045356192347558
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9764457373441546,
+      "p3_iou_after_filter": 0.9764457373441546
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8624320259533889,
+      "p3_iou_after_filter": 0.8624320259533889
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7215791526432909,
+      "p3_iou_after_filter": 0.7215791526432909
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.897228482413165,
+      "p3_iou_after_filter": 0.897228482413165
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8569996310320411,
+      "p3_iou_after_filter": 0.8569996310320411
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8879742559085533,
+      "p3_iou_after_filter": 0.8761266891408929
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8999299169911269,
+      "p3_iou_after_filter": 0.8703042908806153
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9561576608368456,
+      "p3_iou_after_filter": 0.9561576608368456
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9178851075473464,
+      "p3_iou_after_filter": 0.9178851075473464
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9410304235639364,
+      "p3_iou_after_filter": 0.9410304235639364
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9266527617003868,
+      "p3_iou_after_filter": 0.9266527617003868
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9628437307879703,
+      "p3_iou_after_filter": 0.9628437307879703
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8730833094368361,
+      "p3_iou_after_filter": 0.8730833094368361
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8761616292775036,
+      "p3_iou_after_filter": 0.8714651019854327
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7703688001102549,
+      "p3_iou_after_filter": 0.7548753302374933
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9257957296125129,
+      "p3_iou_after_filter": 0.9257957296125129
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8409925445163214,
+      "p3_iou_after_filter": 0.8409925445163214
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8215246410223147,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7837723093702101,
+      "p3_iou_after_filter": 0.6940341996952567
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9250086333559693,
+      "p3_iou_after_filter": 0.9250086333559693
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8876008528946927,
+      "p3_iou_after_filter": 0.8876008528946927
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8982356252055709,
+      "p3_iou_after_filter": 0.8982356252055709
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8449975186574219,
+      "p3_iou_after_filter": 0.8449975186574219
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8394088311012411,
+      "p3_iou_after_filter": 0.8394088311012411
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8567675158127405,
+      "p3_iou_after_filter": 0.8567675158127405
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.87990139425131,
+      "p3_iou_after_filter": 0.87990139425131
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9105928299513848,
+      "p3_iou_after_filter": 0.7273870772926272
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9504825718765685,
+      "p3_iou_after_filter": 0.9504825718765685
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9209535427719928,
+      "p3_iou_after_filter": 0.9209535427719928
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9229034239497302,
+      "p3_iou_after_filter": 0.9229034239497302
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7983669136831041,
+      "p3_iou_after_filter": 0.6126280503148612
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8550121444893082,
+      "p3_iou_after_filter": 0.8550121444893082
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9205523565570225,
+      "p3_iou_after_filter": 0.9205523565570225
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9290183977512012,
+      "p3_iou_after_filter": 0.9290183977512012
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7190278282009147,
+      "p3_iou_after_filter": 0.7190278282009147
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9639094359060324,
+      "p3_iou_after_filter": 0.9639094359060324
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8731847905162828,
+      "p3_iou_after_filter": 0.8731847905162828
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8714844433448633,
+      "p3_iou_after_filter": 0.8714844433448633
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9623045457656442,
+      "p3_iou_after_filter": 0.9623045457656442
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7442267739877392,
+      "p3_iou_after_filter": 0.7442267739877392
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.901715594254645,
+      "p3_iou_after_filter": 0.9006615663829706
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8288593953319343,
+      "p3_iou_after_filter": 0.8288593953319343
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8899383337456259,
+      "p3_iou_after_filter": 0.8899383337456259
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7297564765098802,
+      "p3_iou_after_filter": 0.7210908303919451
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7385754116806411,
+      "p3_iou_after_filter": 0.35787686624396375
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8844483069501705,
+      "p3_iou_after_filter": 0.8844483069501705
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9082883519330498,
+      "p3_iou_after_filter": 0.9082883519330498
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8344267756679672,
+      "p3_iou_after_filter": 0.5532519677680533
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.918427307241815,
+      "p3_iou_after_filter": 0.918427307241815
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9683033183509058,
+      "p3_iou_after_filter": 0.9683033183509058
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9656392586714188,
+      "p3_iou_after_filter": 0.9656392586714188
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8677214431452627,
+      "p3_iou_after_filter": 0.8677214431452627
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9233086718011356,
+      "p3_iou_after_filter": 0.9233086718011356
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8391471915203645,
+      "p3_iou_after_filter": 0.8391471915203645
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8975124551568805,
+      "p3_iou_after_filter": 0.8975124551568805
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9312885390541006,
+      "p3_iou_after_filter": 0.9224824323456017
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9190499619651797,
+      "p3_iou_after_filter": 0.9190499619651797
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8325995281767041,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9112921152705976,
+      "p3_iou_after_filter": 0.9112921152705976
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9151985075744423,
+      "p3_iou_after_filter": 0.8505629273613802
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9235099366476428,
+      "p3_iou_after_filter": 0.9235099366476428
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9601179993089536,
+      "p3_iou_after_filter": 0.9601179993089536
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6990137311888757,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9469603090387076,
+      "p3_iou_after_filter": 0.9469603090387076
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8352772036259757,
+      "p3_iou_after_filter": 0.7199543811660941
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8176276440410488,
+      "p3_iou_after_filter": 0.8176276440410488
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9348932696577252,
+      "p3_iou_after_filter": 0.9348932696577252
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8917421228498269,
+      "p3_iou_after_filter": 0.8917421228498269
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8890547799967624,
+      "p3_iou_after_filter": 0.8890547799967624
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9158635423413268,
+      "p3_iou_after_filter": 0.9158635423413268
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8804173395073505,
+      "p3_iou_after_filter": 0.8571396703260302
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9009230234013197,
+      "p3_iou_after_filter": 0.9009230234013197
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9427380197104891,
+      "p3_iou_after_filter": 0.9427380197104891
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9411580991569793,
+      "p3_iou_after_filter": 0.9411580991569793
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9068098496016801,
+      "p3_iou_after_filter": 0.874860952888324
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7398816947413125,
+      "p3_iou_after_filter": 0.575808087624907
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8943150472343266,
+      "p3_iou_after_filter": 0.8943150472343266
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8613133611945962,
+      "p3_iou_after_filter": 0.8591781166591536
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9402433167720203,
+      "p3_iou_after_filter": 0.9402433167720203
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9077309335136952,
+      "p3_iou_after_filter": 0.9077309335136952
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9166149635940661,
+      "p3_iou_after_filter": 0.9166149635940661
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9036997451600227,
+      "p3_iou_after_filter": 0.9036997451600227
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8431933351361485,
+      "p3_iou_after_filter": 0.8431933351361485
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8576989606461242,
+      "p3_iou_after_filter": 0.8315653699329706
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9305853931942755,
+      "p3_iou_after_filter": 0.9305853931942755
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9343958551821228,
+      "p3_iou_after_filter": 0.9343958551821228
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8887611403535983,
+      "p3_iou_after_filter": 0.8887611403535983
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8357436371110778,
+      "p3_iou_after_filter": 0.8015005820776295
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8612519731851069,
+      "p3_iou_after_filter": 0.811069663534207
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8510452754031529,
+      "p3_iou_after_filter": 0.8510452754031529
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9562827475041565,
+      "p3_iou_after_filter": 0.9562827475041565
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9538514337721954,
+      "p3_iou_after_filter": 0.9538514337721954
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8300168350008433,
+      "p3_iou_after_filter": 0.8300168350008433
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9296057644824589,
+      "p3_iou_after_filter": 0.9296057644824589
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9194985717539998,
+      "p3_iou_after_filter": 0.8532373782813345
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9128933519708886,
+      "p3_iou_after_filter": 0.9128933519708886
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9277548957326948,
+      "p3_iou_after_filter": 0.9277548957326948
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7559015061582073,
+      "p3_iou_after_filter": 0.7559015061582073
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9496644850174868,
+      "p3_iou_after_filter": 0.9496644850174868
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.919775023074536,
+      "p3_iou_after_filter": 0.919775023074536
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9513573692095724,
+      "p3_iou_after_filter": 0.9513573692095724
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9066276101299773,
+      "p3_iou_after_filter": 0.9066276101299773
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.828364795039777,
+      "p3_iou_after_filter": 0.828364795039777
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8432807543186882,
+      "p3_iou_after_filter": 0.7972259124449877
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.752123618221715,
+      "p3_iou_after_filter": 0.5920578604869422
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9620228383736112,
+      "p3_iou_after_filter": 0.9620228383736112
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.922073001595997,
+      "p3_iou_after_filter": 0.922073001595997
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9426832963033286,
+      "p3_iou_after_filter": 0.9426832963033286
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8160496790767238,
+      "p3_iou_after_filter": 0.8160496790767238
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8852915133634209,
+      "p3_iou_after_filter": 0.8852915133634209
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9078624877059119,
+      "p3_iou_after_filter": 0.9078624877059119
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.601543319648453,
+      "p3_iou_after_filter": 0.5783861578875484
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9672157484610969,
+      "p3_iou_after_filter": 0.9672157484610969
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8668691339956189,
+      "p3_iou_after_filter": 0.8668691339956189
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9285379538679607,
+      "p3_iou_after_filter": 0.9285379538679607
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7851390215224248,
+      "p3_iou_after_filter": 0.7851390215224248
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9158899723766111,
+      "p3_iou_after_filter": 0.9158899723766111
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.7310800339973244,
+      "p3_iou_after_filter": 0.7310800339973244
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8502903146751173,
+      "p3_iou_after_filter": 0.8502903146751173
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9226171414897127,
+      "p3_iou_after_filter": 0.9226171414897127
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7197224147402522,
+      "p3_iou_after_filter": 0.7197224147402522
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9537911357640996,
+      "p3_iou_after_filter": 0.9537911357640996
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9310332002585565,
+      "p3_iou_after_filter": 0.9310332002585565
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9071101089738266,
+      "p3_iou_after_filter": 0.9071101089738266
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8880185892427398,
+      "p3_iou_after_filter": 0.8880185892427398
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9185689220062379,
+      "p3_iou_after_filter": 0.9185689220062379
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9763793559383491,
+      "p3_iou_after_filter": 0.9763793559383491
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8601642756335787,
+      "p3_iou_after_filter": 0.8601642756335787
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8683023838285842,
+      "p3_iou_after_filter": 0.8683023838285842
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7672993892087738,
+      "p3_iou_after_filter": 0.7672993892087738
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8854650947543735,
+      "p3_iou_after_filter": 0.8854650947543735
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8991715935844754,
+      "p3_iou_after_filter": 0.8991715935844754
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8673692574272391,
+      "p3_iou_after_filter": 0.8673692574272391
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8656862565789056,
+      "p3_iou_after_filter": 0.8656862565789056
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9279505416639208,
+      "p3_iou_after_filter": 0.9279505416639208
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9093091325893393,
+      "p3_iou_after_filter": 0.9093091325893393
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.888310871613615,
+      "p3_iou_after_filter": 0.888310871613615
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9410386515840543,
+      "p3_iou_after_filter": 0.9410386515840543
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8826038503848362,
+      "p3_iou_after_filter": 0.8191634674913498
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9064209310365491,
+      "p3_iou_after_filter": 0.9064209310365491
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8486147359889123,
+      "p3_iou_after_filter": 0.8322814773783166
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8242566953957691,
+      "p3_iou_after_filter": 0.8226727755177953
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9109930986658337,
+      "p3_iou_after_filter": 0.9109930986658337
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8031133568217501,
+      "p3_iou_after_filter": 0.8031133568217501
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9469268907523207,
+      "p3_iou_after_filter": 0.9469268907523207
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6609454350428654,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9450433968999403,
+      "p3_iou_after_filter": 0.9450433968999403
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6885288060606537,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8291534681545821,
+      "p3_iou_after_filter": 0.8291534681545821
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9218976411555885,
+      "p3_iou_after_filter": 0.9218976411555885
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9328274654421918,
+      "p3_iou_after_filter": 0.9328274654421918
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8259901864408377,
+      "p3_iou_after_filter": 0.8259901864408377
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9332499475526667,
+      "p3_iou_after_filter": 0.9332499475526667
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.7707335914206486,
+      "p3_iou_after_filter": 0.7707335914206486
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8442117441867615,
+      "p3_iou_after_filter": 0.8442117441867615
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9052841541452986,
+      "p3_iou_after_filter": 0.9052841541452986
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8856529100748284,
+      "p3_iou_after_filter": 0.8856529100748284
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8463140880698018,
+      "p3_iou_after_filter": 0.8463140880698018
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7244347717875605,
+      "p3_iou_after_filter": 0.6229477884133734
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.909127391345373,
+      "p3_iou_after_filter": 0.909127391345373
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9216236926257908,
+      "p3_iou_after_filter": 0.9216236926257908
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6894593477092527,
+      "p3_iou_after_filter": 0.6894593477092527
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9462881337135604,
+      "p3_iou_after_filter": 0.9462881337135604
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9148977946628376,
+      "p3_iou_after_filter": 0.9148977946628376
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9526549066839756,
+      "p3_iou_after_filter": 0.9526549066839756
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8176964496502525,
+      "p3_iou_after_filter": 0.814463384912146
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9440154365845428,
+      "p3_iou_after_filter": 0.9440154365845428
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9027562621917702,
+      "p3_iou_after_filter": 0.9027562621917702
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9082187872869951,
+      "p3_iou_after_filter": 0.9082187872869951
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8770283655505008,
+      "p3_iou_after_filter": 0.8770283655505008
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6046027013922282,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8432699915534653,
+      "p3_iou_after_filter": 0.8432699915534653
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9618454460387745,
+      "p3_iou_after_filter": 0.9618454460387745
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7668444775304767,
+      "p3_iou_after_filter": 0.7668444775304767
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.869011726520908,
+      "p3_iou_after_filter": 0.869011726520908
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7540920376060153,
+      "p3_iou_after_filter": 0.7489934385944886
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.714252328180397,
+      "p3_iou_after_filter": 0.7019072428592658
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8201999316367607,
+      "p3_iou_after_filter": 0.8201999316367607
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8704928315406852,
+      "p3_iou_after_filter": 0.8704928315406852
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7496592066060933,
+      "p3_iou_after_filter": 0.7496592066060933
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8382431393939404,
+      "p3_iou_after_filter": 0.8382431393939404
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7953603244895489,
+      "p3_iou_after_filter": 0.7953603244895489
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9424048361597483,
+      "p3_iou_after_filter": 0.9424048361597483
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9647266473705731,
+      "p3_iou_after_filter": 0.9219485489953954
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7546164572861189,
+      "p3_iou_after_filter": 0.6627658337666631
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9557166071748155,
+      "p3_iou_after_filter": 0.9557166071748155
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6386737366118305,
+      "p3_iou_after_filter": 0.6386737366118305
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9420004779224802,
+      "p3_iou_after_filter": 0.9420004779224802
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7152172856340062,
+      "p3_iou_after_filter": 0.7152172856340062
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6259372449907946,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9603575890253214,
+      "p3_iou_after_filter": 0.9603575890253214
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7678292198766514,
+      "p3_iou_after_filter": 0.7678292198766514
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.939878966740709,
+      "p3_iou_after_filter": 0.939878966740709
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9126890904198576,
+      "p3_iou_after_filter": 0.9126890904198576
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8074059692054268,
+      "p3_iou_after_filter": 0.8074059692054268
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8348358517319975,
+      "p3_iou_after_filter": 0.8348358517319975
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9133571252968345,
+      "p3_iou_after_filter": 0.9133571252968345
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7215378890515413,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7701567934271142,
+      "p3_iou_after_filter": 0.7701567934271142
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8976223716139486,
+      "p3_iou_after_filter": 0.8976223716139486
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8415869402504412,
+      "p3_iou_after_filter": 0.8415869402504412
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.894665933972771,
+      "p3_iou_after_filter": 0.894665933972771
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9131406400385854,
+      "p3_iou_after_filter": 0.9131406400385854
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8918537622726801,
+      "p3_iou_after_filter": 0.8918537622726801
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9138519978240828,
+      "p3_iou_after_filter": 0.9138519978240828
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9247750158677869,
+      "p3_iou_after_filter": 0.9247750158677869
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.893590646800554,
+      "p3_iou_after_filter": 0.893590646800554
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9566070082423618,
+      "p3_iou_after_filter": 0.9566070082423618
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9496473281853289,
+      "p3_iou_after_filter": 0.9496473281853289
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6420703719239083,
+      "p3_iou_after_filter": 0.6420703719239083
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8343151831831109,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8554560245469187,
+      "p3_iou_after_filter": 0.8554560245469187
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9363658639517825,
+      "p3_iou_after_filter": 0.9363658639517825
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.5034710885390233,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9108932874249452,
+      "p3_iou_after_filter": 0.9108932874249452
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9290033395902467,
+      "p3_iou_after_filter": 0.9290033395902467
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.632622077991745,
+      "p3_iou_after_filter": 0.5434090231832339
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.882429321551537,
+      "p3_iou_after_filter": 0.882429321551537
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.79819407266703,
+      "p3_iou_after_filter": 0.79819407266703
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8702225441059452,
+      "p3_iou_after_filter": 0.8702225441059452
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8738824690133519,
+      "p3_iou_after_filter": 0.8737554314751008
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9200265182419793,
+      "p3_iou_after_filter": 0.9200265182419793
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8656689092801798,
+      "p3_iou_after_filter": 0.8656689092801798
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6696555425726907,
+      "p3_iou_after_filter": 0.6610579619682614
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9001733730735082,
+      "p3_iou_after_filter": 0.9001733730735082
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9545708666976893,
+      "p3_iou_after_filter": 0.9545708666976893
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8607155925359551,
+      "p3_iou_after_filter": 0.8607155925359551
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7459264039390554,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8842715827261802,
+      "p3_iou_after_filter": 0.8842715827261802
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7289080205292927,
+      "p3_iou_after_filter": 0.7289080205292927
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9147015125899798,
+      "p3_iou_after_filter": 0.9147015125899798
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.664337428184312,
+      "p3_iou_after_filter": 0.03814586976796692
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8909942591184901,
+      "p3_iou_after_filter": 0.8909942591184901
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8523200966128285,
+      "p3_iou_after_filter": 0.8523200966128285
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9040891732534956,
+      "p3_iou_after_filter": 0.9040891732534956
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9241491267596175,
+      "p3_iou_after_filter": 0.9241491267596175
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9173009056412862,
+      "p3_iou_after_filter": 0.7967918127085718
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7608921842399105,
+      "p3_iou_after_filter": 0.7608921842399105
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.664545401488726,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8961657977110474,
+      "p3_iou_after_filter": 0.8961657977110474
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8736398724739193,
+      "p3_iou_after_filter": 0.8736398724739193
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.86462972784592,
+      "p3_iou_after_filter": 0.86462972784592
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6444020750324134,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8223977529373961,
+      "p3_iou_after_filter": 0.8223977529373961
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7887812970527871,
+      "p3_iou_after_filter": 0.7887812970527871
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9406504061143178,
+      "p3_iou_after_filter": 0.9406504061143178
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9281228572573348,
+      "p3_iou_after_filter": 0.9281228572573348
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9072539614005888,
+      "p3_iou_after_filter": 0.9072539614005888
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9431682322421556,
+      "p3_iou_after_filter": 0.9431682322421556
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8623366855579943,
+      "p3_iou_after_filter": 0.8623366855579943
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9493908199862747,
+      "p3_iou_after_filter": 0.9493908199862747
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6244244455557452,
+      "p3_iou_after_filter": 0.6244244455557452
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9016813128702026,
+      "p3_iou_after_filter": 0.9016813128702026
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.918457302016826,
+      "p3_iou_after_filter": 0.918457302016826
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9137540661952605,
+      "p3_iou_after_filter": 0.9137540661952605
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.657026784370546,
+      "p3_iou_after_filter": 0.657026784370546
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8865399852419974,
+      "p3_iou_after_filter": 0.8865399852419974
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8387788674911315,
+      "p3_iou_after_filter": 0.8387788674911315
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8688843573306119,
+      "p3_iou_after_filter": 0.8263762674467219
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.5749725780776195,
+      "p3_iou_after_filter": 0.5139225040566651
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8899553910717989,
+      "p3_iou_after_filter": 0.8899553910717989
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8899872691234502,
+      "p3_iou_after_filter": 0.8899872691234502
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9375554902698544,
+      "p3_iou_after_filter": 0.9375554902698544
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8910293725944357,
+      "p3_iou_after_filter": 0.8910293725944357
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.905695499620629,
+      "p3_iou_after_filter": 0.905695499620629
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8062593489196949,
+      "p3_iou_after_filter": 0.7416616137308598
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.809068328574087,
+      "p3_iou_after_filter": 0.809068328574087
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8813203602399041,
+      "p3_iou_after_filter": 0.8813203602399041
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9002183475332709,
+      "p3_iou_after_filter": 0.9002183475332709
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9101735606614905,
+      "p3_iou_after_filter": 0.9101735606614905
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9320335146806326,
+      "p3_iou_after_filter": 0.9320335146806326
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8687568197905411,
+      "p3_iou_after_filter": 0.8687568197905411
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9149539185052761,
+      "p3_iou_after_filter": 0.9149539185052761
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8909705538110442,
+      "p3_iou_after_filter": 0.8909705538110442
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.801308450963517,
+      "p3_iou_after_filter": 0.801308450963517
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.897539079598343,
+      "p3_iou_after_filter": 0.897539079598343
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9661331163377328,
+      "p3_iou_after_filter": 0.9661331163377328
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9564023014839559,
+      "p3_iou_after_filter": 0.9564023014839559
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8846294085487953,
+      "p3_iou_after_filter": 0.8765290822762931
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9397595042270617,
+      "p3_iou_after_filter": 0.9397595042270617
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8848183615613906,
+      "p3_iou_after_filter": 0.8848183615613906
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9570347196600362,
+      "p3_iou_after_filter": 0.9570347196600362
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7672868937675036,
+      "p3_iou_after_filter": 0.7626077145356086
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8099728697461342,
+      "p3_iou_after_filter": 0.8099728697461342
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8016457835836387,
+      "p3_iou_after_filter": 0.8016457835836387
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7542931539513856,
+      "p3_iou_after_filter": 0.4656124950949074
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8670678298923119,
+      "p3_iou_after_filter": 0.8670678298923119
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8671840220586171,
+      "p3_iou_after_filter": 0.8671840220586171
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8588385983737213,
+      "p3_iou_after_filter": 0.8588385983737213
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7659643949686242,
+      "p3_iou_after_filter": 0.7659643949686242
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8020036223710852,
+      "p3_iou_after_filter": 0.5000202200567245
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6780006127484982,
+      "p3_iou_after_filter": 0.6780006127484982
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9641552523285315,
+      "p3_iou_after_filter": 0.9641552523285315
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8275095067023139,
+      "p3_iou_after_filter": 0.8275095067023139
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9540011357988674,
+      "p3_iou_after_filter": 0.9540011357988674
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9214238247311771,
+      "p3_iou_after_filter": 0.9214238247311771
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6068418352805881,
+      "p3_iou_after_filter": 0.08936082335266092
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6471914317867217,
+      "p3_iou_after_filter": 0.6471914317867217
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9097478358669153,
+      "p3_iou_after_filter": 0.9097478358669153
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8167012449871366,
+      "p3_iou_after_filter": 0.8167012449871366
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8575896461613679,
+      "p3_iou_after_filter": 0.8041449185957332
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9360268254477612,
+      "p3_iou_after_filter": 0.9360268254477612
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8643707630153504,
+      "p3_iou_after_filter": 0.8643707630153504
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8376927599842265,
+      "p3_iou_after_filter": 0.8376927599842265
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9170533985850755,
+      "p3_iou_after_filter": 0.9170533985850755
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9128949522659197,
+      "p3_iou_after_filter": 0.9128949522659197
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8436707039009587,
+      "p3_iou_after_filter": 0.8436707039009587
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.3879225582553081,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6372332721449019,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9333592295517853,
+      "p3_iou_after_filter": 0.9333592295517853
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8570877058567309,
+      "p3_iou_after_filter": 0.8570877058567309
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7914116072776556,
+      "p3_iou_after_filter": 0.7914116072776556
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8872196829710812,
+      "p3_iou_after_filter": 0.8872196829710812
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9298256846768125,
+      "p3_iou_after_filter": 0.9298256846768125
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9585271456275455,
+      "p3_iou_after_filter": 0.9585271456275455
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.915967076735409,
+      "p3_iou_after_filter": 0.915967076735409
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8882868643881111,
+      "p3_iou_after_filter": 0.8882868643881111
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9150806806889068,
+      "p3_iou_after_filter": 0.9150806806889068
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.941026752690223,
+      "p3_iou_after_filter": 0.941026752690223
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9401019849854837,
+      "p3_iou_after_filter": 0.9401019849854837
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9021012533032678,
+      "p3_iou_after_filter": 0.894004958643054
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9194011178006064,
+      "p3_iou_after_filter": 0.9194011178006064
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8875821480101234,
+      "p3_iou_after_filter": 0.8875821480101234
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7123465708386322,
+      "p3_iou_after_filter": 0.672324449977722
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.79835853156931,
+      "p3_iou_after_filter": 0.79835853156931
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7849261734258703,
+      "p3_iou_after_filter": 0.7849261734258703
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9344577304363212,
+      "p3_iou_after_filter": 0.9344577304363212
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9504235004387305,
+      "p3_iou_after_filter": 0.9504235004387305
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8111241043152861,
+      "p3_iou_after_filter": 0.7753202777933615
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.788090305147598,
+      "p3_iou_after_filter": 0.6609706761215294
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9416473649275113,
+      "p3_iou_after_filter": 0.9416473649275113
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.922118573147403,
+      "p3_iou_after_filter": 0.5320536363164702
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7568955433783608,
+      "p3_iou_after_filter": 0.7568955433783608
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8505510186782339,
+      "p3_iou_after_filter": 0.8505510186782339
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.6933152885540919,
+      "p3_iou_after_filter": 0.6477595498583198
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7517395601021717,
+      "p3_iou_after_filter": 0.7517395601021717
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8021902960980012,
+      "p3_iou_after_filter": 0.8021902960980012
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8327924263977283,
+      "p3_iou_after_filter": 0.797000497726602
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8032037243271134,
+      "p3_iou_after_filter": 0.7508946546986287
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8519620749603787,
+      "p3_iou_after_filter": 0.8519620749603787
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.885204599864447,
+      "p3_iou_after_filter": 0.885204599864447
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.861351001669841,
+      "p3_iou_after_filter": 0.861351001669841
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9136323921415863,
+      "p3_iou_after_filter": 0.9136323921415863
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.933105510783501,
+      "p3_iou_after_filter": 0.933105510783501
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8573585327750154,
+      "p3_iou_after_filter": 0.8573585327750154
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9321092963715025,
+      "p3_iou_after_filter": 0.9321092963715025
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9020707028413211,
+      "p3_iou_after_filter": 0.9020707028413211
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8878295199610787,
+      "p3_iou_after_filter": 0.8878295199610787
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.757419375675539,
+      "p3_iou_after_filter": 0.7520731933258578
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7814100955128,
+      "p3_iou_after_filter": 0.7814100955128
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9058813182804726,
+      "p3_iou_after_filter": 0.9058813182804726
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8286761939194017,
+      "p3_iou_after_filter": 0.8286761939194017
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9542786794262698,
+      "p3_iou_after_filter": 0.9542786794262698
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7711929602748876,
+      "p3_iou_after_filter": 0.7711929602748876
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9627653748694808,
+      "p3_iou_after_filter": 0.9627653748694808
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9484714731392472,
+      "p3_iou_after_filter": 0.9484714731392472
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7890901801157755,
+      "p3_iou_after_filter": 0.7890901801157755
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8209824547943552,
+      "p3_iou_after_filter": 0.8209824547943552
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.7647739186308149,
+      "p3_iou_after_filter": 0.7647739186308149
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9530059557361801,
+      "p3_iou_after_filter": 0.9530059557361801
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.861746482149222,
+      "p3_iou_after_filter": 0.861746482149222
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8566275991203851,
+      "p3_iou_after_filter": 0.8566275991203851
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8138213420049709,
+      "p3_iou_after_filter": 0.8138213420049709
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.828856481436469,
+      "p3_iou_after_filter": 0.828856481436469
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9360246053327316,
+      "p3_iou_after_filter": 0.9360246053327316
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9322312775507782,
+      "p3_iou_after_filter": 0.9322312775507782
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8801662210391572,
+      "p3_iou_after_filter": 0.8801662210391572
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8918095948658338,
+      "p3_iou_after_filter": 0.8918095948658338
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9381846349194763,
+      "p3_iou_after_filter": 0.9381846349194763
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9247542285812475,
+      "p3_iou_after_filter": 0.9247542285812475
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.896806732660921,
+      "p3_iou_after_filter": 0.896806732660921
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9156975732559207,
+      "p3_iou_after_filter": 0.9156975732559207
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8813929265747086,
+      "p3_iou_after_filter": 0.8813929265747086
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8680118658522287,
+      "p3_iou_after_filter": 0.8680118658522287
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7627369018037836,
+      "p3_iou_after_filter": 0.7016569420467818
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.753333887527766,
+      "p3_iou_after_filter": 0.2691658802035194
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8391616472013926,
+      "p3_iou_after_filter": 0.8391616472013926
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7858196028710701,
+      "p3_iou_after_filter": 0.7858196028710701
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8792886518007975,
+      "p3_iou_after_filter": 0.8792886518007975
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8616368052294361,
+      "p3_iou_after_filter": 0.8616368052294361
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8460748757960888,
+      "p3_iou_after_filter": 0.8460748757960888
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.9200730097347786,
+      "p3_iou_after_filter": 0.9200730097347786
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8271439244340463,
+      "p3_iou_after_filter": 0.8054842197843177
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7550811644634161,
+      "p3_iou_after_filter": 0.7550811644634161
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8778361459240429,
+      "p3_iou_after_filter": 0.8629187609742028
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8376709733611764,
+      "p3_iou_after_filter": 0.8376709733611764
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8603740515920218,
+      "p3_iou_after_filter": 0.8603740515920218
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9090993356583091,
+      "p3_iou_after_filter": 0.9090993356583091
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8310701298720825,
+      "p3_iou_after_filter": 0.8310701298720825
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8258558534984753,
+      "p3_iou_after_filter": 0.8258558534984753
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9176130162884278,
+      "p3_iou_after_filter": 0.9176130162884278
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8504672416801804,
+      "p3_iou_after_filter": 0.8504672416801804
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9498044740782748,
+      "p3_iou_after_filter": 0.9498044740782748
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9506000699191923,
+      "p3_iou_after_filter": 0.9506000699191923
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7405991781461666,
+      "p3_iou_after_filter": 0.7405991781461666
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9219773922887297,
+      "p3_iou_after_filter": 0.9219773922887297
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9270878841913603,
+      "p3_iou_after_filter": 0.9270878841913603
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8156361516560634,
+      "p3_iou_after_filter": 0.8156361516560634
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8740685924217838,
+      "p3_iou_after_filter": 0.8740685924217838
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9009726290086794,
+      "p3_iou_after_filter": 0.9009726290086794
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8440336732821795,
+      "p3_iou_after_filter": 0.8440336732821795
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9695467295008722,
+      "p3_iou_after_filter": 0.9695467295008722
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8996302533828325,
+      "p3_iou_after_filter": 0.8996302533828325
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9421971792010322,
+      "p3_iou_after_filter": 0.9421971792010322
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9307294964038114,
+      "p3_iou_after_filter": 0.9307294964038114
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.822450519348918,
+      "p3_iou_after_filter": 0.822450519348918
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8235015140648724,
+      "p3_iou_after_filter": 0.8235015140648724
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7925737992972948,
+      "p3_iou_after_filter": 0.6889660029955437
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9278469334283228,
+      "p3_iou_after_filter": 0.9278469334283228
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8892018238608296,
+      "p3_iou_after_filter": 0.8892018238608296
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.752669584992362,
+      "p3_iou_after_filter": 0.7291060671712705
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7224377344191547,
+      "p3_iou_after_filter": 0.7224377344191547
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.795836139418668,
+      "p3_iou_after_filter": 0.795836139418668
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9065797054963461,
+      "p3_iou_after_filter": 0.9065797054963461
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9109261600195595,
+      "p3_iou_after_filter": 0.9109261600195595
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9472725940192348,
+      "p3_iou_after_filter": 0.9472725940192348
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9564940657262112,
+      "p3_iou_after_filter": 0.9564940657262112
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.931360116872474,
+      "p3_iou_after_filter": 0.931360116872474
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9091887842088072,
+      "p3_iou_after_filter": 0.9091887842088072
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8460635895973019,
+      "p3_iou_after_filter": 0.8460635895973019
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7385661659360188,
+      "p3_iou_after_filter": 0.0
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.8522471521379256,
+      "p3_iou_after_filter": 0.8522471521379256
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7252438969201084,
+      "p3_iou_after_filter": 0.7252438969201084
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9068616260136907,
+      "p3_iou_after_filter": 0.9068616260136907
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.8940468371818004,
+      "p3_iou_after_filter": 0.8940468371818004
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9192463806334761,
+      "p3_iou_after_filter": 0.9192463806334761
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7102661518132452,
+      "p3_iou_after_filter": 0.7102661518132452
+    },
+    {
+      "matched_at_workpoint": false,
+      "p3_iou_before_filter": 0.7980298183206357,
+      "p3_iou_after_filter": 0.6335437519635276
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9460610082467413,
+      "p3_iou_after_filter": 0.9460610082467413
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9036508850171571,
+      "p3_iou_after_filter": 0.9036508850171571
+    },
+    {
+      "matched_at_workpoint": true,
+      "p3_iou_before_filter": 0.9729466362816157,
+      "p3_iou_after_filter": 0.9729466362816157
+    }
+  ],
+  "case": {
+    "truth": [
+      0.0,
+      0.0,
+      1.0,
+      0.7424242424242424
+    ],
+    "p3": {
+      "box": [
+        0.017869198694825172,
+        0.04092083498835564,
+        0.8927348852157593,
+        0.7388647794723511
+      ],
+      "score": 0.06371670216321945
+    },
+    "final": {
+      "box": [
+        -0.23899725711706912,
+        -0.023763020833333336,
+        0.8984823515920928,
+        0.9793174050071023
+      ],
+      "score": 0.2897142469882965
+    },
+    "minimum_raw_score_exclusive": 0.001,
+    "final_threshold": 0.031552452594041824,
+    "iou_threshold": 0.75
+  },
+  "expected": {
+    "after_score_floor": 144,
+    "before_score_floor_only": 21,
+    "no_qualifying_p3": 44
+  },
+  "source_teacher_sha256": "cb0c67bbdb70d72031058fc20e580f7d38899c65cd117615d8bc131030b257b3"
+}
